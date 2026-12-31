@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#10051f">
+  <title>A Little New Year Surprise</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <canvas id="stars"></canvas>
+  <div class="glow glow-one"></div><div class="glow glow-two"></div>
+
+  <main>
+    <section class="screen active" id="intro">
+      <p class="eyebrow">A LITTLE SURPRISE FOR</p>
+      <h1>Happy New Year,<br><span id="herName">My Love</span></h1>
+      <p class="sub">A new year, another chapter, and countless memories waiting to be made.</p>
+      <button class="primary" id="startBtn">Open your surprise <span>✦</span></button>
+      <p class="tiny">Made with love, just for you</p>
+    </section>
+
+    <section class="screen" id="loading">
+      <div class="orbit"><span>✦</span></div>
+      <h2>Gathering our little memories...</h2>
+      <p class="sub">Just a moment, something special is coming.</p>
+    </section>
+
+    <section class="screen" id="note">
+      <p class="eyebrow">A NOTE FOR YOU</p>
+      <h2>Before the year begins...</h2>
+      <div class="letter">
+        <p id="noteText">I just want you to know how special you are to me. Thank you for being a beautiful part of my life. I hope this year brings you happiness, peace, and everything your heart wishes for.</p>
+        <p class="signature">With love, <span id="yourName">Your Name</span> ♡</p>
+      </div>
+      <button class="primary next">Keep going <span>→</span></button>
+    </section>
+
+    <section class="screen" id="wishes">
+      <p class="eyebrow">MY WISH FOR YOU</p>
+      <h2>May this year bring you...</h2>
+      <div class="wish-list">
+        <div>✧ <span>Joy in every little thing you do</span></div>
+        <div>✧ <span>Dreams that turn into reality</span></div>
+        <div>✧ <span>Peace, laughter, and endless smiles</span></div>
+        <div>✧ <span>More beautiful moments together</span></div>
+      </div>
+      <button class="primary next">One more thing <span>→</span></button>
+    </section>
+
+    <section class="screen" id="promise">
+      <p class="eyebrow">A LITTLE PROMISE</p>
+      <h2>Something from my heart</h2>
+      <button class="envelope" id="openEnvelope" aria-label="Open the letter">
+        <span class="envelope-heart">♡</span><span class="envelope-hint">Tap to open</span>
+      </button>
+      <div class="promise-card" id="promiseCard">
+        <p id="promiseText">I may not be perfect, but I promise to keep choosing you, cheering for you, and making more beautiful memories with you.</p>
+        <span>♡</span>
+      </div>
+      <button class="primary next" id="promiseNext" hidden>Our memories <span>→</span></button>
+    </section>
+
+    <section class="screen" id="memories">
+      <p class="eyebrow">LITTLE MOMENTS, BIG MEMORIES</p>
+      <h2>My favourite memories</h2>
+      <p class="sub">Every picture has a story. These are some of my favourites.</p>
+      <div class="photo-grid" id="photoGrid">
+        <figure class="polaroid"><img src="assets/photos/photo1.jpg" alt="Our memory 1"><figcaption>Our little moment ♡</figcaption></figure>
+        <figure class="polaroid tilted"><img src="assets/photos/photo2.jpg" alt="Our memory 2"><figcaption>One to remember ✨</figcaption></figure>
+        <figure class="polaroid"><img src="assets/photos/photo3.jpg" alt="Our memory 3"><figcaption>My happy place</figcaption></figure>
+        <figure class="polaroid tilted-left"><img src="assets/photos/photo4.jpg" alt="Our memory 4"><figcaption>More memories to come ♡</figcaption></figure>
+      </div>
+      <button class="primary next">The last surprise <span>→</span></button>
+    </section>
+
+    <section class="screen" id="final">
+      <p class="eyebrow">AND MY BIGGEST WISH IS...</p>
+      <div class="final-sparkle">✦</div>
+      <h1>More memories with you.<br><span>You are my favourite person.</span></h1>
+      <p class="sub" id="finalText">Here's to us, to new beginnings, and to a year full of love. Happy New Year! ❤️</p>
+      <p class="final-sign">Forever cheering for you,<br><strong id="finalName">Your Name</strong></p>
+      <button class="secondary" id="replayBtn">Watch it again ↻</button>
+    </section>
+  </main>
+
+  <audio id="bgMusic" src="assets/music/song.mp3" loop preload="none"></audio>
+  <button class="music-toggle" id="musicToggle" title="Music on/off" aria-label="Toggle music">♫</button>
+  <script src="script.js"></script>
+</body>
+</html>
